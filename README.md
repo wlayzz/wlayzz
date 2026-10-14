@@ -37,6 +37,11 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center">Devolutions Server</td>
+      <td align="center">Privileged Credential Interception</td>
+      <td align="center"><a href="https://devolutions.net/security/advisories/DEVO-2026-0030/"><b>CVE-2026-13327</b></a></td>
+    </tr>
+    <tr>
       <td align="center">Thales Suspicious</td>
       <td align="center">Remote Code Execution</td>
       <td align="center"><a href="https://github.com/thalesgroup-cert/suspicious/security/advisories/GHSA-x85x-9mrm-wwvp"><b>CVE-2026-13014</b></a></td>
