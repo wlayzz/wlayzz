@@ -1,1 +1,1 @@
-{"issuer": "https://raw.githubusercontent.com/wlayzz/wlayzz/main/albe-recheck-x9", "jwks_uri": "https://albe.console/v1/auth/jwks/internal-auth"}
+{"issuer": "https://raw.githubusercontent.com/wlayzz/wlayzz/main/albe-recheck-x9", "jwks_uri": "https://raw.githubusercontent.com/wlayzz/wlayzz/main/albe-recheck-x9/jwks.json"}
