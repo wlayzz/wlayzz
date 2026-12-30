@@ -1,0 +1,4 @@
+{
+ "issuer": "https://raw.githubusercontent.com/wlayzz/wlayzz/main/albe-check-8443",
+ "jwks_uri": "https://auth.openai.com:8443/.well-known/jwks.json"
+}
